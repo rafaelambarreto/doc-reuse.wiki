@@ -74,17 +74,14 @@ Se você quiser automatizar ainda mais o processo, pode criar scripts ou usar pl
    node scripts/generateDocs.js
    ```
 
-### Passo 3: Construir e Implantar
+### Passo 3: Testar build 
 
-Depois de configurar os componentes reutilizáveis e, se necessário, adicionar scripts de automação, você pode construir e implantar sua documentação.
+Execute o comando a seguir para conferir se deu tudo certo e o build da doc está funcionando: 
 
-1. **Construir o site:**
-   ```bash
-   npm run build
-   ```
+```bash
+npm run build
+```
 
-2. **Implantar:**
-   Siga as instruções de implantação do Docusaurus para seu ambiente específico.
 
 ### Conclusão
 
